@@ -1,4 +1,9 @@
-DB_source_site - Feuille 1.tsv
-api-keys.txt
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+*.xlsx
+*.tsv
 output.json
-sample_output.py
